@@ -1,7 +1,7 @@
 "use client";
 
-import { useState } from "react";
-import { defaultPaintId, getPaintMatches, getPaints, paintRanges } from "./mock-paints";
+import { useMemo, useRef, useState } from "react";
+import { defaultPaintId, getPaintMatches, getPaints, isComparablePaint, paintRanges } from "./paint-catalog.mjs";
 
 function PaintCard({ paint, selected = false, closest = false }) {
   return (
@@ -9,12 +9,31 @@ function PaintCard({ paint, selected = false, closest = false }) {
       <div className="paint-swatch" style={{ backgroundColor: paint.hex }} aria-hidden="true" />
       <div className="paint-card-copy">
         <h3>{paint.name}</h3>
+        {paint.range !== "Tone Pro" && <p className="paint-range-name">{paint.range}</p>}
         <div className="paint-card-details">
           <span>{paint.hex}</span>
-          {closest && <span className="closest-label">Closest sample</span>}
+          {closest && <span className="closest-label">Closest swatch</span>}
         </div>
       </div>
     </article>
+  );
+}
+
+function NoPaintMatches({ paint, targetRange }) {
+  const targetLabel = paintRanges[targetRange];
+  let reason = `Paintdex has no compatible ${targetLabel} swatches for this paint.`;
+
+  if (!isComparablePaint(paint)) {
+    reason = `Paintdex lists this product as ${paint.range} (${paint.type}). Matching is limited to opaque Base, Layer, and Tone Pro paints.`;
+  } else if (paint.metallic === true) {
+    reason = `This paint has a metallic finish. Paintdex has no compatible metallic ${targetLabel} paints.`;
+  }
+
+  return (
+    <div className="match-empty">
+      <p>No direct {targetLabel} equivalent</p>
+      <span>{reason}</span>
+    </div>
   );
 }
 
@@ -22,20 +41,26 @@ export default function PaintComparison() {
   const [range, setRange] = useState("traditional");
   const [selectedId, setSelectedId] = useState(defaultPaintId);
   const [search, setSearch] = useState("");
+  const paintList = useRef(null);
 
   const paints = getPaints(range);
   const selectedPaint = paints.find((paint) => paint.id === selectedId);
-  const matches = getPaintMatches(selectedId);
+  const matches = useMemo(() => getPaintMatches(selectedId), [selectedId]);
   const targetRange = range === "traditional" ? "tonePro" : "traditional";
   const matchCount = `${matches.length} ${matches.length === 1 ? "match" : "matches"}`;
   const searchTerm = search.trim().toLowerCase();
-  const filteredPaints = paints.filter((paint) => paint.name.toLowerCase().includes(searchTerm));
+  const filteredPaints = paints.filter((paint) => `${paint.name} ${paint.range}`.toLowerCase().includes(searchTerm));
 
   function changeRange(nextRange) {
-    const nextPaint = matches[0] ?? getPaints(nextRange)[0];
+    const nextPaint = matches[0] ?? getPaints(nextRange).find(isComparablePaint);
     setRange(nextRange);
     setSelectedId(nextPaint.id);
     setSearch("");
+  }
+
+  function updateSearch(event) {
+    setSearch(event.target.value);
+    paintList.current?.scrollTo({ top: 0 });
   }
 
   return (
@@ -71,12 +96,12 @@ export default function PaintComparison() {
             placeholder="Enter a paint name"
             spellCheck={false}
             value={search}
-            onChange={(event) => setSearch(event.target.value)}
+            onChange={updateSearch}
           />
         </div>
 
         {filteredPaints.length > 0 ? (
-          <ul className="paint-options" key={range} aria-label={`${paintRanges[range]} sample paints`}>
+          <ul className="paint-options" key={range} ref={paintList} aria-label={`${paintRanges[range]} paints`}>
             {filteredPaints.map((paint) => (
               <li key={paint.id}>
                 <button
@@ -86,7 +111,10 @@ export default function PaintComparison() {
                   onClick={() => setSelectedId(paint.id)}
                 >
                   <span className="mini-swatch" style={{ backgroundColor: paint.hex }} aria-hidden="true" />
-                  <span>{paint.name}</span>
+                  <span className="paint-option-copy">
+                    <span>{paint.name}</span>
+                    {range === "traditional" && <span className="paint-range-name">{paint.range}</span>}
+                  </span>
                 </button>
               </li>
             ))}
@@ -99,7 +127,7 @@ export default function PaintComparison() {
       <div className="paint-results">
         <div className="results-heading">
           <h2>Color comparison</h2>
-          <p>Paint names, swatches, and matches are fictional.</p>
+          <p>Approximate digital color similarities</p>
         </div>
 
         <div className="comparison-grid">
@@ -122,10 +150,7 @@ export default function PaintComparison() {
                 ))}
               </div>
             ) : (
-              <div className="match-empty">
-                <p>No matches found</p>
-                <span>Try another starting paint to see sample matches.</span>
-              </div>
+              <NoPaintMatches paint={selectedPaint} targetRange={targetRange} />
             )}
           </div>
         </div>

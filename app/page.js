@@ -20,7 +20,7 @@ export default function Home() {
         <section className="hero" aria-labelledby="page-title">
           <div className="shell hero-inner">
             <div className="hero-copy">
-              <span className="demo-label">Fictional demo data</span>
+              <a className="source-label" href="/paintdex-notices.txt">Paintdex data credits and licenses</a>
               <h1 id="page-title">Warhammer paint comparison</h1>
               <p>Find similar colors across Traditional Warhammer and Tone Pro paints.</p>
             </div>

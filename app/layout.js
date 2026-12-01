@@ -2,7 +2,7 @@ import "./globals.css";
 
 export const metadata = {
   title: "Paint Bench | Warhammer Paint Comparison",
-  description: "Compare Traditional Warhammer and Tone Pro paint swatches in either direction using fictional sample data.",
+  description: "Compare Traditional Warhammer and Tone Pro paints in either direction using approximate digital swatches from Paintdex.",
 };
 
 export default function RootLayout({ children }) {

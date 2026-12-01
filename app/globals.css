@@ -105,7 +105,8 @@ button {
   text-underline-offset: 0.3em;
 }
 
-.site-header :focus-visible {
+.site-header :focus-visible,
+.source-label:focus-visible {
   outline-color: #e6ae86;
 }
 
@@ -128,7 +129,7 @@ button {
   z-index: 1;
 }
 
-.demo-label {
+.source-label {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
@@ -138,9 +139,15 @@ button {
   color: #f4d7ad;
   font-size: 0.8125rem;
   font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
 }
 
-.demo-label::before {
+.source-label:hover {
+  background: #2d3c2e;
+}
+
+.source-label::before {
   width: 0.39rem;
   height: 0.39rem;
   border-radius: 50%;
@@ -388,6 +395,20 @@ button {
   outline-offset: -2px;
 }
 
+.paint-option-copy {
+  display: flex;
+  min-width: 0;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 0.4rem;
+}
+
+.paint-range-name {
+  color: var(--muted);
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
 .mini-swatch {
   flex: 0 0 1.1rem;
   height: 1.1rem;
@@ -493,6 +514,10 @@ button {
   letter-spacing: -0.02em;
   line-height: 1.25;
   overflow-wrap: anywhere;
+}
+
+.paint-card-copy > .paint-range-name {
+  margin-top: 0.15rem;
 }
 
 .paint-card-details {
