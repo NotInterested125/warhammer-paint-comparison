@@ -1,0 +1,322 @@
+[
+  {
+    "id": "black-templars-black-armour",
+    "title": "Black Armour",
+    "game": "Warhammer 40,000",
+    "faction": "Black Templars",
+    "model": null,
+    "finishedColors": ["black"],
+    "aliases": ["Black Templars Black", "Black Templars Black Armor"],
+    "sourceUrl": "https://eavy-archive.com/40k/space-marines/?modal=black-templars&block=black-armour"
+  },
+  {
+    "id": "black-templars-red-weapon-casing",
+    "title": "Red Weapon Casing",
+    "game": "Warhammer 40,000",
+    "faction": "Black Templars",
+    "model": null,
+    "finishedColors": ["red"],
+    "aliases": ["Black Templars Red", "Black Templars Red Casing"],
+    "sourceUrl": "https://eavy-archive.com/40k/space-marines/?modal=black-templars&block=red-weapon-casing"
+  },
+  {
+    "id": "black-templars-grimaldus-armour",
+    "title": "Grimaldus' Armour",
+    "game": "Warhammer 40,000",
+    "faction": "Black Templars",
+    "model": "Grimaldus",
+    "finishedColors": ["black"],
+    "aliases": ["Grimaldus Black", "Grimaldus Black Armor"],
+    "sourceUrl": "https://eavy-archive.com/40k/space-marines/?modal=black-templars&block=grimaldus-armour"
+  },
+  {
+    "id": "skaven-stormfiends-black-armour",
+    "title": "Black Armour",
+    "game": "Age of Sigmar",
+    "faction": "Skaven",
+    "model": "Stormfiends",
+    "finishedColors": ["black"],
+    "aliases": ["Skaven Black", "Stormfiends Black", "Stormfiends Black Armor"],
+    "sourceUrl": "https://eavy-archive.com/age-of-sigmar/skaven/?modal=stormfiends&block=black-armour"
+  },
+  {
+    "id": "skaven-thanquol-and-boneripper-blue-armour",
+    "title": "Blue Armour",
+    "game": "Age of Sigmar",
+    "faction": "Skaven",
+    "model": "Thanquol and Boneripper",
+    "finishedColors": ["blue"],
+    "aliases": ["Thanquol Blue", "Thanquol and Boneripper Blue Armor"],
+    "sourceUrl": "https://eavy-archive.com/age-of-sigmar/skaven/?modal=thanquol-and-boneripper&block=blue-armour"
+  },
+  {
+    "id": "idoneth-deepkin-isharann-tidecaster-turquoise-cloth",
+    "title": "Turquoise Cloth",
+    "game": "Age of Sigmar",
+    "faction": "Idoneth Deepkin",
+    "model": "Isharann Tidecaster",
+    "finishedColors": ["turquoise", "teal", "blue"],
+    "aliases": ["Isharann Tidecaster Teal", "Idoneth Deepkin Turquoise"],
+    "sourceUrl": "https://eavy-archive.com/age-of-sigmar/idoneth-deepkin/?modal=isharann-tidecaster&block=turquoise-cloth"
+  },
+  {
+    "id": "idoneth-deepkin-isharann-tidecaster-pink-crown",
+    "title": "Pink Crown",
+    "game": "Age of Sigmar",
+    "faction": "Idoneth Deepkin",
+    "model": "Isharann Tidecaster",
+    "finishedColors": ["pink"],
+    "aliases": ["Isharann Tidecaster Pink"],
+    "sourceUrl": "https://eavy-archive.com/age-of-sigmar/idoneth-deepkin/?modal=isharann-tidecaster&block=pink-crown"
+  },
+  {
+    "id": "idoneth-deepkin-akhelian-morrsarr-guard-purple-skin",
+    "title": "Purple Skin",
+    "game": "Age of Sigmar",
+    "faction": "Idoneth Deepkin",
+    "model": "Akhelian Morrsarr Guard",
+    "finishedColors": ["purple", "violet"],
+    "aliases": ["Akhelian Morrsarr Guard Purple", "Morrsarr Guard Purple"],
+    "sourceUrl": "https://eavy-archive.com/age-of-sigmar/idoneth-deepkin/?modal=akhelian-morrsarr-guard&block=purple-skin"
+  },
+  {
+    "id": "adepta-sororitas-novitiates-outer-habit",
+    "title": "Outer Habit",
+    "game": "Warhammer 40,000",
+    "faction": "Adepta Sororitas",
+    "model": "Novitiates",
+    "finishedColors": ["brown"],
+    "aliases": ["Adepta Sororitas Brown", "Novitiates Brown", "Novitiates Brown Outer Habit"],
+    "sourceUrl": "https://eavy-archive.com/40k/adepta-sororitas/?modal=novitiates&block=outer-habit"
+  },
+  {
+    "id": "adepta-sororitas-order-of-our-martyred-lady-black-armour",
+    "title": "Black Armour",
+    "game": "Warhammer 40,000",
+    "faction": "Adepta Sororitas",
+    "model": null,
+    "finishedColors": ["black"],
+    "aliases": ["Adepta Sororitas Black", "Order of Our Martyred Lady Black", "Order of Our Martyred Lady Black Armor"],
+    "sourceUrl": "https://eavy-archive.com/40k/adepta-sororitas/?modal=order-of-our-martyred-lady&block=black-armour"
+  },
+  {
+    "id": "adeptus-mechanicus-mars-red-cloak",
+    "title": "Red Cloak",
+    "game": "Warhammer 40,000",
+    "faction": "Adeptus Mechanicus",
+    "model": null,
+    "finishedColors": ["red"],
+    "aliases": ["Adeptus Mechanicus Red", "Mars Forge World Red", "Mars Red Cloak"],
+    "sourceUrl": "https://eavy-archive.com/40k/adeptus-mechanicus/?modal=mars-forge-world&block=red-cloak"
+  },
+  {
+    "id": "adeptus-mechanicus-mars-cream-cloak-and-vehicle-armour",
+    "title": "Cream Cloak & Vehicle Armour",
+    "game": "Warhammer 40,000",
+    "faction": "Adeptus Mechanicus",
+    "model": null,
+    "finishedColors": ["cream"],
+    "aliases": ["Adeptus Mechanicus Cream", "Mars Forge World Cream", "Mars Cream Vehicle Armor"],
+    "sourceUrl": "https://eavy-archive.com/40k/adeptus-mechanicus/?modal=mars-forge-world&block=cream-cloak-vehicle-armour"
+  },
+  {
+    "id": "astra-militarum-cadian-shock-troops-flak-armour",
+    "title": "Flak Armour",
+    "game": "Warhammer 40,000",
+    "faction": "Astra Militarum",
+    "model": "Cadian Shock Troops",
+    "finishedColors": ["green"],
+    "aliases": ["Astra Militarum Green", "Cadian Shock Troops Green", "Cadian Green Flak Armor"],
+    "sourceUrl": "https://eavy-archive.com/40k/astra-militarum/?modal=cadian-shock-troops&block=flak-armour"
+  },
+  {
+    "id": "astra-militarum-death-korps-of-krieg-grey-greatcoat-outside",
+    "title": "Grey Greatcoat Outside",
+    "game": "Warhammer 40,000",
+    "faction": "Astra Militarum",
+    "model": "Death Korps of Krieg",
+    "finishedColors": ["grey", "blue"],
+    "aliases": ["Astra Militarum Grey", "Death Korps of Krieg Grey", "Krieg Gray Greatcoat"],
+    "sourceUrl": "https://eavy-archive.com/40k/astra-militarum/?modal=death-korps-of-krieg&block=grey-greatcoat-outside"
+  },
+  {
+    "id": "alpha-legion-armour",
+    "title": "Armour",
+    "game": "Warhammer 40,000",
+    "faction": "Alpha Legion",
+    "model": null,
+    "finishedColors": ["teal", "green", "blue"],
+    "aliases": ["Alpha Legion Teal", "Alpha Legion Teal Armor", "Chaos Space Marines Alpha Legion Teal"],
+    "sourceUrl": "https://eavy-archive.com/40k/chaos-space-marines/?modal=alpha-legion&block=armour"
+  },
+  {
+    "id": "world-eaters-red-armour",
+    "title": "Red Armour",
+    "game": "Warhammer 40,000",
+    "faction": "World Eaters",
+    "model": null,
+    "finishedColors": ["red"],
+    "aliases": ["World Eaters Red", "World Eaters Red Armor", "Chaos Space Marines World Eaters Red"],
+    "sourceUrl": "https://eavy-archive.com/40k/chaos-space-marines/?modal=world-eaters&block=red-armour"
+  },
+  {
+    "id": "aeldari-maugan-ra-red-spirit-stones",
+    "title": "Red Spirit Stones",
+    "game": "Warhammer 40,000",
+    "faction": "Aeldari",
+    "model": "Maugan Ra",
+    "finishedColors": ["red"],
+    "aliases": ["Aeldari Red", "Maugan Ra Red", "Maugan Ra Red Spirit Stones"],
+    "sourceUrl": "https://eavy-archive.com/40k/aeldari/?modal=maugan-ra&block=red-spirit-stones"
+  },
+  {
+    "id": "aeldari-corsair-voidscarred-turquoise-armour",
+    "title": "Turquoise Armour",
+    "game": "Warhammer 40,000",
+    "faction": "Aeldari",
+    "model": "Corsair Voidscarred",
+    "finishedColors": ["turquoise", "teal", "blue"],
+    "aliases": ["Aeldari Turquoise", "Corsair Voidscarred Turquoise", "Corsair Voidscarred Teal Armor"],
+    "sourceUrl": "https://eavy-archive.com/40k/aeldari/?modal=corsair-voidscarred&block=turquoise-armour"
+  },
+  {
+    "id": "necrons-szarekhan-dynasty-brass-armour",
+    "title": "Brass Armour",
+    "game": "Warhammer 40,000",
+    "faction": "Necrons",
+    "model": null,
+    "finishedColors": ["brass"],
+    "aliases": ["Necrons Brass", "Szarekhan Dynasty Brass", "Szarekhan Dynasty Brass Armor"],
+    "sourceUrl": "https://eavy-archive.com/40k/necrons/?modal=szarekhan-dynasty&block=brass-armour"
+  },
+  {
+    "id": "necrons-szarekhan-dynasty-green-energy",
+    "title": "Green Energy",
+    "game": "Warhammer 40,000",
+    "faction": "Necrons",
+    "model": null,
+    "finishedColors": ["green"],
+    "aliases": ["Necrons Green", "Necrons Green Energy", "Szarekhan Dynasty Green"],
+    "sourceUrl": "https://eavy-archive.com/40k/necrons/?modal=szarekhan-dynasty&block=green-energy"
+  },
+  {
+    "id": "orks-ghazghkull-thraka-skin",
+    "title": "Skin",
+    "game": "Warhammer 40,000",
+    "faction": "Orks",
+    "model": "Ghazghkull Thraka",
+    "finishedColors": ["green"],
+    "aliases": ["Orks Green", "Ghazghkull Thraka Green", "Ghazghkull Green Skin"],
+    "sourceUrl": "https://eavy-archive.com/40k/orks/?modal=ghazghkull-thraka&block=skin"
+  },
+  {
+    "id": "orks-beast-snaggas-white-armour",
+    "title": "White Armour",
+    "game": "Warhammer 40,000",
+    "faction": "Orks",
+    "model": "Beast Snaggas",
+    "finishedColors": ["white"],
+    "aliases": ["Orks White", "Beast Snaggas White", "Beast Snaggas White Armor"],
+    "sourceUrl": "https://eavy-archive.com/40k/orks/?modal=orks-beast-snaggas&block=white-armour"
+  },
+  {
+    "id": "tyranids-hive-fleet-behemoth-chitonous-armour",
+    "title": "Chitonous Armour",
+    "game": "Warhammer 40,000",
+    "faction": "Tyranids",
+    "model": null,
+    "finishedColors": ["black", "turquoise", "blue"],
+    "aliases": ["Tyranids Black", "Hive Fleet Behemoth Black", "Behemoth Black Carapace"],
+    "sourceUrl": "https://eavy-archive.com/40k/tyranids/?modal=hive-fleet-behemoth&block=chitonous-armour"
+  },
+  {
+    "id": "tyranids-hive-fleet-leviathan-light-chitinous-armour",
+    "title": "Light Chitinous Armour",
+    "game": "Warhammer 40,000",
+    "faction": "Tyranids",
+    "model": null,
+    "finishedColors": ["purple", "magenta"],
+    "aliases": ["Tyranids Purple", "Hive Fleet Leviathan Purple", "Leviathan Purple Carapace"],
+    "sourceUrl": "https://eavy-archive.com/40k/tyranids/?modal=hive-fleet-leviathan&block=light-chitinous-armour"
+  },
+  {
+    "id": "stormcast-eternals-anvils-black-armour",
+    "title": "Black Armour",
+    "game": "Age of Sigmar",
+    "faction": "Stormcast Eternals",
+    "model": null,
+    "finishedColors": ["black"],
+    "aliases": ["Stormcast Eternals Black", "Anvils of the Heldenhammer Black", "Anvils of the Heldenhammer Black Armor"],
+    "sourceUrl": "https://eavy-archive.com/age-of-sigmar/stormcast-eternals/?modal=hammers-of-the-heldenhammer&block=black-armour"
+  },
+  {
+    "id": "stormcast-eternals-yndrasta-white-gold",
+    "title": "White Gold",
+    "game": "Age of Sigmar",
+    "faction": "Stormcast Eternals",
+    "model": "Yndrasta, the Celestial Spear",
+    "finishedColors": ["gold"],
+    "aliases": ["Stormcast Eternals Gold", "Yndrasta Gold", "Yndrasta White Gold"],
+    "sourceUrl": "https://eavy-archive.com/age-of-sigmar/stormcast-eternals/?modal=yndrasta-the-celestial-spear&block=white-gold"
+  },
+  {
+    "id": "seraphon-aggradon-lancers-aggradon-scales",
+    "title": "Aggradon Scales",
+    "game": "Age of Sigmar",
+    "faction": "Seraphon",
+    "model": "Aggradon Lancers",
+    "finishedColors": ["red", "orange"],
+    "aliases": ["Seraphon Red", "Aggradon Lancers Red", "Aggradon Orange Scales"],
+    "sourceUrl": "https://eavy-archive.com/age-of-sigmar/seraphon/?modal=aggradon-lancers&block=aggradon-scales"
+  },
+  {
+    "id": "seraphon-kroxigors-scales",
+    "title": "Scales",
+    "game": "Age of Sigmar",
+    "faction": "Seraphon",
+    "model": "Kroxigors",
+    "finishedColors": ["teal", "green"],
+    "aliases": ["Seraphon Teal", "Kroxigors Teal", "Kroxigors Green Scales"],
+    "sourceUrl": "https://eavy-archive.com/age-of-sigmar/seraphon/?modal=kroxigors&block=scales"
+  },
+  {
+    "id": "nighthaunt-dreadblade-harrows-horse-skin",
+    "title": "Horse Skin",
+    "game": "Age of Sigmar",
+    "faction": "Nighthaunt",
+    "model": "Dreadblade Harrows",
+    "finishedColors": ["blue", "teal", "green"],
+    "aliases": ["Nighthaunt Blue", "Dreadblade Harrows Blue", "Dreadblade Harrows Teal Horse Skin"],
+    "sourceUrl": "https://eavy-archive.com/age-of-sigmar/nighthaunt/?modal=dreadblade-harrows&block=horse-skin"
+  },
+  {
+    "id": "nighthaunt-lady-olynder-shroud",
+    "title": "Shroud",
+    "game": "Age of Sigmar",
+    "faction": "Nighthaunt",
+    "model": "Lady Olynder, Mortarch of Grief",
+    "finishedColors": ["white", "teal", "blue", "green"],
+    "aliases": ["Nighthaunt White", "Lady Olynder White", "Lady Olynder Teal Shroud"],
+    "sourceUrl": "https://eavy-archive.com/age-of-sigmar/nighthaunt/?modal=lady-olynder-mortarch-of-grief&block=shroud"
+  },
+  {
+    "id": "soulblight-gravelords-nagash-teal-fabric",
+    "title": "Teal Fabric",
+    "game": "Age of Sigmar",
+    "faction": "Soulblight Gravelords",
+    "model": "Nagash, Supreme Lord of the Undead",
+    "finishedColors": ["teal"],
+    "aliases": ["Soulblight Gravelords Teal", "Nagash Teal"],
+    "sourceUrl": "https://eavy-archive.com/age-of-sigmar/soulblight-gravelords/?modal=nagash-supreme-lord-of-the-undead&block=teal-fabric"
+  },
+  {
+    "id": "soulblight-gravelords-prince-vhordrai-red-metallic-armour",
+    "title": "Red Metallic Armour",
+    "game": "Age of Sigmar",
+    "faction": "Soulblight Gravelords",
+    "model": "Prince Vhordrai, Lord of the Crimson Keep",
+    "finishedColors": ["red"],
+    "aliases": ["Soulblight Gravelords Red", "Prince Vhordrai Red", "Prince Vhordrai Red Metallic Armor"],
+    "sourceUrl": "https://eavy-archive.com/age-of-sigmar/soulblight-gravelords/?modal=prince-vhordrai-lord-of-the-crimson-keep&block=red-metallic-armour"
+  }
+]

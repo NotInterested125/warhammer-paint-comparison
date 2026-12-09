@@ -20,6 +20,12 @@ You can start editing the page by modifying `app/page.js`. The page auto-updates
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Recipe index
+
+[`data/recipes.json`](data/recipes.json) stores a small index of verified ’Eavy Archive links. Each entry has its own stable ID, original title, game, faction, optional model or unit, finished colors, search aliases, and source URL. Separate IDs keep recipes with the same title distinct.
+
+When recipe details are cleared for reuse, add an optional ordered `steps` array to each recipe. A step can have a technique, ingredients, mixing ratios, and a reference to an earlier mix. Keep each ingredient's source label and add a `paintdexId` only when the exact product in [`data/warhammer.json`](data/warhammer.json) is verified. That ID can open the existing approximate Tone Pro comparison for eligible paints.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

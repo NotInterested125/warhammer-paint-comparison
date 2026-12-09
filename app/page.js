@@ -1,4 +1,5 @@
 import PaintComparison from "./paint-comparison";
+import RecipeSearch from "./recipe-search";
 
 export default function Home() {
   return (
@@ -34,14 +35,7 @@ export default function Home() {
 
         <div className="shell page-content">
           <PaintComparison />
-
-          <section className="recipe-panel" id="recipes" aria-labelledby="recipes-title">
-            <span className="recipe-icon" aria-hidden="true"><i /></span>
-            <div>
-              <h2 id="recipes-title">Painting recipe search</h2>
-              <p>Planned search by faction, model, or finished color, using only ’Eavy Archive after accuracy and reuse permissions are confirmed.</p>
-            </div>
-          </section>
+          <RecipeSearch />
         </div>
       </main>
     </>

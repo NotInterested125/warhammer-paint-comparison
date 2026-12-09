@@ -246,8 +246,7 @@ button {
   border-inline-end: 1px solid var(--line);
 }
 
-.comparison h2,
-.recipe-panel h2 {
+.comparison h2 {
   font-size: 1.24rem;
   font-weight: 700;
   letter-spacing: -0.04em;
@@ -564,45 +563,6 @@ button {
   font-size: 0.875rem;
 }
 
-.recipe-panel {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.9rem;
-  padding: 1.2rem clamp(1.05rem, 2.4vw, 1.8rem);
-  border: 1px solid #d6e0d6;
-  border-radius: 0.85rem;
-  background: #eaf0e8;
-  scroll-margin-top: 1rem;
-}
-
-.recipe-panel p {
-  margin-top: 0.25rem;
-  color: var(--muted);
-  font-size: 1rem;
-  line-height: 1.5;
-}
-
-.recipe-icon {
-  position: relative;
-  display: grid;
-  flex: 0 0 2.6rem;
-  height: 2.6rem;
-  place-items: center;
-  border-radius: 0.6rem;
-  background: #d6e3d5;
-}
-
-.recipe-icon i {
-  width: 0.92rem;
-  height: 1.15rem;
-  border: 1.5px solid #435e4c;
-  border-radius: 0.12rem;
-  background-image: repeating-linear-gradient(#435e4c 0 1px, transparent 1px 0.24rem);
-  background-position: center 0.27rem;
-  background-size: 0.45rem 0.51rem;
-  background-repeat: no-repeat;
-}
-
 .site-footer {
   padding: 1rem 1.5rem;
   border-top: 1px solid var(--line);
@@ -703,9 +663,5 @@ button {
 
   .match-grid {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .recipe-icon {
-    display: none;
   }
 }
