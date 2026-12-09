@@ -8,7 +8,7 @@ export default function Home() {
         <div className="shell header-inner">
           <a className="wordmark" href="#top">
             <span className="brand-mark" aria-hidden="true"><i /><i /><i /></span>
-            Paint Bench
+            Pigment &amp; Ruin
           </a>
           <nav className="site-nav" aria-label="Page sections">
             <a href="#comparison">Compare paints</a>
@@ -21,15 +21,11 @@ export default function Home() {
         <section className="hero" aria-labelledby="page-title">
           <div className="shell hero-inner">
             <div className="hero-copy">
+              <h1 id="page-title">Compare Warhammer paints</h1>
+              <p>Find similar colors across Traditional Warhammer and Tone Pro.</p>
               <a className="source-label" href="/paintdex-notices.txt">Paintdex data credits and licenses</a>
-              <h1 id="page-title">Warhammer paint comparison</h1>
-              <p>Find similar colors across Traditional Warhammer and Tone Pro paints.</p>
             </div>
-            <div className="palette-art" aria-hidden="true">
-              <span className="palette-card palette-card-moss" />
-              <span className="palette-card palette-card-clay" />
-              <span className="palette-card palette-card-ochre" />
-            </div>
+            <div className="workshop-art" aria-hidden="true" />
           </div>
         </section>
 

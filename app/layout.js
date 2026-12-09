@@ -1,8 +1,13 @@
-import "./globals.css";
+import "./workshop.css";
+
+const title = "Pigment & Ruin | Warhammer Paint Comparison and Recipes";
+const description = "Compare Traditional Warhammer and Tone Pro digital swatches and find miniature painting recipes by faction, model, or finished color.";
 
 export const metadata = {
-  title: "Paint Bench | Warhammer Paint Comparison",
-  description: "Compare Traditional Warhammer and Tone Pro paints in either direction using approximate digital swatches from Paintdex.",
+  title,
+  description,
+  applicationName: "Pigment & Ruin",
+  openGraph: { title, description, siteName: "Pigment & Ruin" },
 };
 
 export default function RootLayout({ children }) {
